@@ -72,7 +72,7 @@ function tampilkan(kategori) {
     const laku = b.status === "terjual";
     const tombol = laku
       ? `<a class="btn btn--dark" aria-disabled="true">Sudah terjual</a>`
-      : `<a class="btn btn--dark" href="${linkWA(`Halo KosCycle, saya tertarik dengan ${b.nama} (${b.kode}). Apakah masih ada?`)}" target="_blank" rel="noopener">${iconWA}Tanya<span class="hide-sm"> via WhatsApp</span></a>`;
+      : `<a class="btn btn--dark" href="${linkWA(`Halo KosCycle, saya tertarik dengan ${b.nama} (${b.kode}). Apakah masih ada?`)}" target="_blank" rel="noopener">${iconWA}<span>Tanya<span class="hide-sm"> via WhatsApp</span></span></a>`;
     return `
       <article class="product${laku ? " is-sold" : ""}">
         <div class="product__img ${b.warna}">
